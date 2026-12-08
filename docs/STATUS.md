@@ -62,7 +62,15 @@ Todas registradas sem intervalo (`x.y.z`) no `package.json`; um teste (`scripts/
 
 ## 5. Integração contínua
 
-Situação: aguardando a primeira execução no GitHub.
+Workflow `CI` (`.github/workflows/ci.yml`) no branch `claude/relaxed-hypatia-w75h8b`:
+
+| Commit | Evento | Resultado |
+|---|---|---|
+| `6d91ae4` | push | **falhou** em `npm run verify`: o `README.md` não estava formatado pelo Prettier |
+| `65fe141` | push | passou |
+| `65fe141` | pull_request (PR #1) | passou |
+
+A falha foi corrigida em `65fe141` com um commit novo, sem reescrever histórico. Os commits seguintes a este registro também passam pelo CI; o resultado deles fica no PR.
 
 ## 6. Pendências
 
