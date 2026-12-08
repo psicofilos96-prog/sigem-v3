@@ -92,3 +92,10 @@ As listas P1 a P4 aparecem na ADR como "entrega da Fase 0", mas `docs/FASE-0.md`
 - **P9.** Modo escuro: os tokens existem (`.dark`), mas não há seletor na interface; decidir se entra.
 - **P10.** Ícone do site (favicon): o padrão do gerador foi removido; falta o ícone oficial.
 - **P11.** Atualização para TypeScript 7 (seção 1).
+
+## P6 — nomes das variáveis de conexão (resolvida em 08/12/2026)
+
+Aprovados por Yulian. Lista em `.env.example`, somente nomes:
+- Públicas: `NEXT_PUBLIC_SUPABASE_URL`, `NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY`.
+- Privadas, só no servidor: `SIGEM_APP_DB_URL` (papel `sigem_app_conn`), `SUPABASE_JWT_ISSUER` (validação do token, B24), `CPF_HMAC_KEY`, `CPF_AES_KEY`, `INEP_HMAC_KEY`, `INEP_AES_KEY`.
+- Não há chave de administrador (`service_role`) na lista. A ADR não a usa.
