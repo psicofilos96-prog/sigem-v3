@@ -1,7 +1,5 @@
+import { HomeScreen } from "@/components/home/home-screen";
+
 export default function HomePage() {
-  return (
-    <main>
-      <h1>SIGEM</h1>
-    </main>
-  );
+  return <HomeScreen />;
 }
