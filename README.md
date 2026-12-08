@@ -79,21 +79,21 @@ O mesmo comando roda no GitHub Actions em cada push e pull request (`.github/wor
 
 ## Outros comandos
 
-| Comando | O que faz |
-|---|---|
-| `npm run typecheck` | Só a tipagem |
-| `npm run lint` | Só o lint |
-| `npm run format` | Formata os arquivos com o Prettier |
-| `npm test` | Só os testes |
+| Comando             | O que faz                          |
+| ------------------- | ---------------------------------- |
+| `npm run typecheck` | Só a tipagem                       |
+| `npm run lint`      | Só o lint                          |
+| `npm run format`    | Formata os arquivos com o Prettier |
+| `npm test`          | Só os testes                       |
 
 ## Organização
 
-| Caminho | Conteúdo |
-|---|---|
-| `src/app/` | Rotas (App Router): layout, tela inicial, carregamento, erro e página não encontrada |
-| `src/components/shell/` | Casca: cabeçalho e área principal |
-| `src/components/states/` | Estados padrão: carregamento, vazio e erro |
-| `src/components/ui/` | Componentes base do shadcn/ui |
-| `src/styles/tokens.css` | Tokens de design (cores, tipografia, espaçamento, raios) — fonte única |
-| `scripts/verify.mjs` | Checagem local única |
-| `docs/` | ADR, instruções de fase e situação do projeto |
+| Caminho                  | Conteúdo                                                                             |
+| ------------------------ | ------------------------------------------------------------------------------------ |
+| `src/app/`               | Rotas (App Router): layout, tela inicial, carregamento, erro e página não encontrada |
+| `src/components/shell/`  | Casca: cabeçalho e área principal                                                    |
+| `src/components/states/` | Estados padrão: carregamento, vazio e erro                                           |
+| `src/components/ui/`     | Componentes base do shadcn/ui                                                        |
+| `src/styles/tokens.css`  | Tokens de design (cores, tipografia, espaçamento, raios) — fonte única               |
+| `scripts/verify.mjs`     | Checagem local única                                                                 |
+| `docs/`                  | ADR, instruções de fase e situação do projeto                                        |
